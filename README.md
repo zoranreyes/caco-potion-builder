@@ -5,3 +5,6 @@ A web app for planning *Skyrim* potions with kryptopyr's *Complete Alchemy and C
 - Search for ingredients by name, or show only those with a particular combination of effects.
 - Add up to three ingredients to your potion and preview each effect's relative magnitude.
 - Include or filter out ingredients added by *Beyond Skyrim: Bruma* and *Hunterborn*.
+
+Zoran's comment:
+It's a fork from the original build that is published on github page: https://zoranreyes.github.io/caco-potion-builder/
